@@ -1,12 +1,12 @@
 import { format } from "date-fns";
-
-import { Separator } from "@/components/ui/separator";
-import { formatCurrency } from "@/lib/utils";
 import {
   NameType,
   Payload,
   ValueType,
 } from "recharts/types/component/DefaultTooltipContent";
+
+import { Separator } from "@/components/ui/separator";
+import { formatCurrency } from "@/lib/utils";
 
 type CustomTooltipProps = {
   active: boolean | undefined;
@@ -31,7 +31,7 @@ export const CustomTooltip = ({ active, payload }: CustomTooltipProps) => {
       <div className="p-2 px-3 space-y-1">
         <div className="flex items-center justify-between gap-x-4">
           <div className="flex items-center gap-x-2">
-            <div className="size-1.5 bg-blue-500 rounded-full" />
+            <div className="size-1.5 bg-blue-500 rounded-full" aria-hidden />
 
             <p className="text-sm text-muted-foreground">Income</p>
           </div>
@@ -43,7 +43,7 @@ export const CustomTooltip = ({ active, payload }: CustomTooltipProps) => {
 
         <div className="flex items-center justify-between gap-x-4">
           <div className="flex items-center gap-x-2">
-            <div className="size-1.5 bg-rose-500 rounded-full" />
+            <div className="size-1.5 bg-rose-500 rounded-full" aria-hidden />
 
             <p className="text-sm text-muted-foreground">Expenses</p>
           </div>
