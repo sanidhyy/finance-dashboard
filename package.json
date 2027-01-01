@@ -123,7 +123,7 @@
     "sonner": "^2.0.8",
     "tailwind-merge": "^2.6.1",
     "tailwindcss-animate": "^1.0.7",
-    "zod": "^3.25.76",
+    "zod": "^4.6.7",
     "zustand": "^4.5.7"
   },
   "devDependencies": {
